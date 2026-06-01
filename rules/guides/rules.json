@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-GUI-001",
+      "category": "guides",
+      "title": "Missing guides module",
+      "severity": "HIGH",
+      "description": "Guides project missing guides module.",
+      "impact": "AEM Guides content cannot be deployed.",
+      "recommendation": "Add guides module per AEM Guides archetype.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "missing-module",
+      "checkerConfig": { "moduleName": "guides" },
+      "appliesTo": ["GUIDES", "MIXED"],
+      "version": "1.0"
+    }
+  ]
+}

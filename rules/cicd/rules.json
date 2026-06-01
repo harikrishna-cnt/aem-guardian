@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-CI-001",
+      "category": "cicd",
+      "title": "Missing Cloud Manager configuration",
+      "severity": "MEDIUM",
+      "description": "No .cloudmanager/ directory found.",
+      "impact": "Pipeline customization may be incomplete.",
+      "recommendation": "Add .cloudmanager/ with pipeline configuration.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "missing-cloudmanager-config",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

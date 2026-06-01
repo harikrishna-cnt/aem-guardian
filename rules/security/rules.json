@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-SEC-001",
+      "category": "security",
+      "title": "Administrative ResourceResolver",
+      "severity": "CRITICAL",
+      "description": "getAdministrativeResourceResolver() detected.",
+      "impact": "Critical security vulnerability.",
+      "recommendation": "Use service user with mapped ACLs.",
+      "autoFixSupported": false,
+      "fixLevel": "REQUIRES_APPROVAL",
+      "checker": "admin-resolver",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-SEC-002",
+      "category": "security",
+      "title": "Secrets in OSGi configuration",
+      "severity": "CRITICAL",
+      "description": "Hardcoded secrets found in .cfg.json files.",
+      "impact": "Credential exposure in source control.",
+      "recommendation": "Use Cloud Manager secret environment variables.",
+      "autoFixSupported": false,
+      "fixLevel": "REQUIRES_APPROVAL",
+      "checker": "secrets-in-config",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

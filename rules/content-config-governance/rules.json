@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-CCG-001",
+      "category": "content-config-governance",
+      "title": "Hardcoded page content in code package",
+      "severity": "MEDIUM",
+      "description": "jcr:title or page content found in /apps or /conf packages.",
+      "impact": "Author-managed content should not be code-deployed.",
+      "recommendation": "Move page content to ui.content or author environment.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "hardcoded-content",
+      "checkerConfig": {},
+      "appliesTo": ["SITES", "MIXED"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-CCG-002",
+      "category": "content-config-governance",
+      "title": "Author-managed path in filter.xml",
+      "severity": "HIGH",
+      "description": "filter.xml includes /content/site paths that should be author-managed.",
+      "impact": "Code deployments may overwrite author content.",
+      "recommendation": "Remove /content/site from code package filters.",
+      "autoFixSupported": false,
+      "fixLevel": "REQUIRES_APPROVAL",
+      "checker": "author-managed-path",
+      "checkerConfig": {},
+      "appliesTo": ["SITES", "MIXED"],
+      "version": "1.0"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-OSGI-001",
+      "category": "osgi-r7",
+      "title": "Non-cloud run mode folders",
+      "severity": "MEDIUM",
+      "description": "config.author or config.publish folders instead of cloud run modes.",
+      "impact": "Configs may not apply in AEMaaCS environments.",
+      "recommendation": "Use config.dev, config.stage, config.prod.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "non-cloud-runmodes",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

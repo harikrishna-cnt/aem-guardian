@@ -1,0 +1,18 @@
+{
+  "name": "aem-guardian-vscode",
+  "displayName": "AEM Guardian AI",
+  "description": "Real-time AEM governance suggestions from Guardian scan reports",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters"],
+  "activationEvents": ["onLanguage:java", "onLanguage:xml", "onLanguage:html"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aem-guardian.scan",
+        "title": "AEM Guardian: Scan Workspace"
+      }
+    ]
+  }
+}

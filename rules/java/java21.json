@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-J21-001",
+      "category": "java",
+      "title": "Prefer records for immutable DTOs",
+      "severity": "LOW",
+      "description": "Simple immutable data class could use Java 21 record.",
+      "impact": "Missed opportunity for concise, safe data carriers.",
+      "recommendation": "Convert to record when all fields are final.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "prefer-records",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-J21-002",
+      "category": "java",
+      "title": "Switch expression opportunity",
+      "severity": "LOW",
+      "description": "Traditional switch could use switch expression syntax.",
+      "impact": "Reduced readability and exhaustiveness checking.",
+      "recommendation": "Refactor to switch expressions where appropriate.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "switch-expression",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

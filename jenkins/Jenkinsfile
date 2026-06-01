@@ -1,0 +1,51 @@
+#!/bin/groovy
+// Jenkins pipeline wrapper for AEM Guardian CLI
+
+pipeline {
+    agent any
+
+    parameters {
+        string(name: 'REPO_PATH', defaultValue: '.', description: 'Path to AEM repository')
+        choice(name: 'FORMAT', choices: ['json', 'html'], description: 'Report format')
+        booleanParam(name: 'APPLY_FIXES', defaultValue: false, description: 'Apply safe auto-fixes')
+    }
+
+    environment {
+        OPENAI_API_KEY = credentials('openai-api-key')
+    }
+
+    stages {
+        stage('Build') {
+            steps {
+                sh 'mvn -B package -DskipTests'
+            }
+        }
+
+        stage('Scan') {
+            steps {
+                sh """
+                    java -jar aem-guardian-cli/target/aem-guardian.jar scan ${params.REPO_PATH} \
+                        --format ${params.FORMAT} \
+                        --output guardian-report.${params.FORMAT == 'html' ? 'html' : 'json'}
+                """
+            }
+        }
+
+        stage('Fix') {
+            when {
+                expression { params.APPLY_FIXES }
+            }
+            steps {
+                sh """
+                    java -jar aem-guardian-cli/target/aem-guardian.jar fix ${params.REPO_PATH} --apply
+                """
+            }
+        }
+
+        stage('Archive') {
+            steps {
+                archiveArtifacts artifacts: 'guardian-report.*', allowEmptyArchive: true
+            }
+        }
+    }
+}

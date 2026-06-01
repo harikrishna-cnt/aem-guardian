@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-SLG-001",
+      "category": "sling",
+      "title": "Multiple ResourceResolver lookups",
+      "severity": "MEDIUM",
+      "description": "resourceResolver.getResource(path) called multiple times for same path.",
+      "impact": "Unnecessary repository lookups.",
+      "recommendation": "Cache the Resource reference.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "duplicate-resource-lookup",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

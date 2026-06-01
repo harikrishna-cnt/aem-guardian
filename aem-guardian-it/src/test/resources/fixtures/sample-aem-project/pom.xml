@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example.aem</groupId>
+    <artifactId>aem-test-project</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <aem.sdk.api>2024.11.0</aem.sdk.api>
+    </properties>
+    <modules>
+        <module>core</module>
+        <module>ui.apps</module>
+        <module>ui.content</module>
+        <module>dispatcher</module>
+    </modules>
+</project>

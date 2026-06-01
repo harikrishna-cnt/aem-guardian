@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-SM-001",
+      "category": "sling-models",
+      "title": "Missing defaultInjectionStrategy",
+      "severity": "MEDIUM",
+      "description": "Sling Model missing @Model defaultInjectionStrategy.",
+      "impact": "Optional injection failures may cause runtime NPEs.",
+      "recommendation": "Add defaultInjectionStrategy = DefaultInjectionStrategy.OPTIONAL.",
+      "autoFixSupported": true,
+      "fixLevel": "SAFE_AUTO_FIX",
+      "checker": "missing-default-injection-strategy",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-SM-002",
+      "category": "sling-models",
+      "title": "Request adaptable overused",
+      "severity": "LOW",
+      "description": "Model uses Request.class adaptable when Resource.class suffices.",
+      "impact": "Tighter coupling to request lifecycle.",
+      "recommendation": "Prefer Resource or SlingHttpServletRequest only when needed.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "request-adaptable-overuse",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

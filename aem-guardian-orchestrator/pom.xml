@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.adobe.aem.guardian</groupId>
+        <artifactId>aem-guardian</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+    <artifactId>aem-guardian-orchestrator</artifactId>
+    <name>AEM Guardian Orchestrator</name>
+    <dependencies>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-scanner</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-classifier</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-rules-engine</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-agent-structure</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-agent-java</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-agent-frontend</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-agent-content</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-agent-sonar</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem.guardian</groupId>
+            <artifactId>aem-guardian-ai</artifactId>
+        </dependency>
+    </dependencies>
+</project>

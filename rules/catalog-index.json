@@ -1,0 +1,89 @@
+{
+  "catalogVersion": "1.0.0",
+  "categories": [
+    {
+      "id": "project-structure",
+      "name": "Project Structure Rules",
+      "prefix": "AEM-PS",
+      "ruleFile": "project-structure/rules.json"
+    },
+    {
+      "id": "cloud-readiness",
+      "name": "AEMaaCS Cloud Readiness Rules",
+      "prefix": "AEM-CR",
+      "ruleFile": "cloud-readiness/rules.json"
+    },
+    {
+      "id": "java11",
+      "name": "Java 11 Coding Rules",
+      "prefix": "AEM-J11",
+      "ruleFile": "java/java11.json"
+    },
+    {
+      "id": "java21",
+      "name": "Java 21 Coding Rules",
+      "prefix": "AEM-J21",
+      "ruleFile": "java/java21.json"
+    },
+    {
+      "id": "sling",
+      "name": "Sling Rules",
+      "prefix": "AEM-SLG",
+      "ruleFile": "sling/rules.json"
+    },
+    {
+      "id": "sling-models",
+      "name": "Sling Models Rules",
+      "prefix": "AEM-SM",
+      "ruleFile": "sling-models/rules.json"
+    },
+    {
+      "id": "security",
+      "name": "Security Rules",
+      "prefix": "AEM-SEC",
+      "ruleFile": "security/rules.json"
+    },
+    {
+      "id": "performance",
+      "name": "Performance Rules",
+      "prefix": "AEM-PERF",
+      "ruleFile": "performance/rules.json"
+    },
+    {
+      "id": "osgi-r7",
+      "name": "OSGi / R7 Rules",
+      "prefix": "AEM-OSGI",
+      "ruleFile": "osgi-r7/rules.json"
+    },
+    {
+      "id": "ui-frontend",
+      "name": "UI Frontend Rules",
+      "prefix": "AEM-UI",
+      "ruleFile": "ui-frontend/rules.json"
+    },
+    {
+      "id": "content-config-governance",
+      "name": "Content & Config Governance Rules",
+      "prefix": "AEM-CCG",
+      "ruleFile": "content-config-governance/rules.json"
+    },
+    {
+      "id": "eds",
+      "name": "EDS-specific Rules",
+      "prefix": "AEM-EDS",
+      "ruleFile": "eds/rules.json"
+    },
+    {
+      "id": "guides",
+      "name": "Guides-specific Rules",
+      "prefix": "AEM-GUI",
+      "ruleFile": "guides/rules.json"
+    },
+    {
+      "id": "cicd",
+      "name": "CI/CD Rules",
+      "prefix": "AEM-CI",
+      "ruleFile": "cicd/rules.json"
+    }
+  ]
+}

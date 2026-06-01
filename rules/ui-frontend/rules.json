@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-UI-001",
+      "category": "ui-frontend",
+      "title": "Vulnerable npm dependency",
+      "severity": "HIGH",
+      "description": "package.json contains dependencies with known vulnerabilities.",
+      "impact": "Security risk in client-side code.",
+      "recommendation": "Run npm audit fix or upgrade affected packages.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "vulnerable-npm-deps",
+      "checkerConfig": {},
+      "appliesTo": ["SITES", "EDS", "MIXED"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-UI-002",
+      "category": "ui-frontend",
+      "title": "jQuery usage in modern stack",
+      "severity": "LOW",
+      "description": "jQuery selectors detected when modern JS framework is present.",
+      "impact": "Unnecessary dependency weight.",
+      "recommendation": "Use native DOM APIs or framework utilities.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "jquery-usage",
+      "checkerConfig": {},
+      "appliesTo": ["SITES", "MIXED"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-UI-003",
+      "category": "ui-frontend",
+      "title": "CSS !important abuse",
+      "severity": "MEDIUM",
+      "description": "Excessive !important declarations in stylesheets.",
+      "impact": "Maintainability and specificity issues.",
+      "recommendation": "Refactor CSS specificity instead of !important.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "css-important-abuse",
+      "checkerConfig": { "threshold": 5 },
+      "appliesTo": ["SITES", "EDS", "MIXED"],
+      "version": "1.0"
+    }
+  ]
+}

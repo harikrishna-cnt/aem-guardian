@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-PERF-001",
+      "category": "performance",
+      "title": "Session save in loop",
+      "severity": "HIGH",
+      "description": "session.save() inside loop detected.",
+      "impact": "Repository performance degradation.",
+      "recommendation": "Batch saves outside loops.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "session-save-in-loop",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

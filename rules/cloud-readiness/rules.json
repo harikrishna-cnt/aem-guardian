@@ -1,0 +1,79 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-CR-001",
+      "category": "cloud-readiness",
+      "title": "Mutable /var repository usage",
+      "severity": "CRITICAL",
+      "description": "Code references mutable /var paths not supported in AEMaaCS.",
+      "impact": "Cloud deployment blocker.",
+      "recommendation": "Use /conf or external storage for mutable data.",
+      "autoFixSupported": false,
+      "fixLevel": "REQUIRES_APPROVAL",
+      "checker": "mutable-var-usage",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-CR-002",
+      "category": "cloud-readiness",
+      "title": "Classic UI remnants detected",
+      "severity": "HIGH",
+      "description": "Project contains classic UI components or references.",
+      "impact": "Unsupported in AEM as a Cloud Service.",
+      "recommendation": "Remove classic UI dependencies and migrate to Touch UI.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "classic-ui-remnants",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-CR-003",
+      "category": "cloud-readiness",
+      "title": "CRXDE dependency detected",
+      "severity": "HIGH",
+      "description": "Code or documentation references CRXDE Lite usage.",
+      "impact": "CRXDE is not available in AEMaaCS.",
+      "recommendation": "Use local SDK or Cloud Manager for development.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "crxde-dependency",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-CR-004",
+      "category": "cloud-readiness",
+      "title": "Unsupported API usage",
+      "severity": "CRITICAL",
+      "description": "Code uses APIs on the AEMaaCS unsupported API list.",
+      "impact": "Runtime failures in cloud environment.",
+      "recommendation": "Replace with supported cloud-compatible APIs.",
+      "autoFixSupported": false,
+      "fixLevel": "REQUIRES_APPROVAL",
+      "checker": "unsupported-api",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-CR-005",
+      "category": "cloud-readiness",
+      "title": "Custom run modes not cloud-aligned",
+      "severity": "MEDIUM",
+      "description": "OSGi configs use non-standard run modes instead of dev/stage/prod.",
+      "impact": "Configuration may not deploy correctly across cloud environments.",
+      "recommendation": "Use config.dev, config.stage, config.prod run modes.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "non-cloud-runmodes",
+      "checkerConfig": {},
+      "appliesTo": ["ALL"],
+      "version": "1.0"
+    }
+  ]
+}

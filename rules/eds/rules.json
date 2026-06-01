@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "ruleId": "AEM-EDS-001",
+      "category": "eds",
+      "title": "Missing fstab.yaml",
+      "severity": "HIGH",
+      "description": "EDS project missing fstab.yaml configuration.",
+      "impact": "Edge Delivery Services will not mount correctly.",
+      "recommendation": "Add fstab.yaml with proper mountpoints.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "missing-fstab",
+      "checkerConfig": {},
+      "appliesTo": ["EDS", "MIXED"],
+      "version": "1.0"
+    },
+    {
+      "ruleId": "AEM-EDS-002",
+      "category": "eds",
+      "title": "Missing blocks structure",
+      "severity": "HIGH",
+      "description": "EDS project missing blocks/ directory.",
+      "impact": "No EDS block components defined.",
+      "recommendation": "Create blocks/ with block definitions.",
+      "autoFixSupported": false,
+      "fixLevel": "SUGGEST",
+      "checker": "missing-blocks",
+      "checkerConfig": {},
+      "appliesTo": ["EDS", "MIXED"],
+      "version": "1.0"
+    }
+  ]
+}
